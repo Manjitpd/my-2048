@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional small helper so grid looks similar if you tweak sizes */
+html,body,#root { height: 100%; }
